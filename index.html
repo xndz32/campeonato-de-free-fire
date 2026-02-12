@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição - Torneio Free Fire</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="background-overlay"></div>
+
+    <div class="container">
+        <header>
+            <h1 class="glitch" data-text="TORNEIO FREE FIRE">TORNEIO FREE FIRE</h1>
+            <p>Garanta sua vaga no Squad</p>
+        </header>
+
+        <form action="https://formsubmit.co/dudugamesark@gmail.com" method="POST" id="ff-form">
+            
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_next" value="https://seusite.com/obrigado.html"> <input type="hidden" name="_subject" value="Nova Inscrição de Squad!">
+
+            <div class="input-group">
+                <label for="teamName">Nome da Guilda/Equipe</label>
+                <input type="text" id="teamName" name="Nome_Equipe" required placeholder="Ex: Los Grandes">
+            </div>
+
+            <div class="input-group">
+                <label for="captain">Nome do Capitão</label>
+                <input type="text" id="captain" name="Nome_Capitao" required placeholder="Seu Nick">
+            </div>
+
+            <div class="row">
+                <div class="input-group">
+                    <label for="uid">ID do Free Fire</label>
+                    <input type="number" id="uid" name="ID_FreeFire" required placeholder="UID Numérico">
+                </div>
+                <div class="input-group">
+                    <label for="phone">WhatsApp</label>
+                    <input type="tel" id="phone" name="WhatsApp" required placeholder="(XX) 9XXXX-XXXX">
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label for="obs">Membros do Squad (Nicks)</label>
+                <textarea id="obs" name="Membros_Squad" rows="3" placeholder="Nick 1, Nick 2, Nick 3..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-booyah">
+                <span>CONFIRMAR INSCRIÇÃO</span>
+            </button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
